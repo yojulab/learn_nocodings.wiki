@@ -1,0 +1,1 @@
+- [자동화 툴, AI로 더 자동화하는 방법 (유호석 라이즈모먼트AI 대표)](https://youtu.be/JIPSIEzck3I?si=TO-M89vEBbjjZZKW)
