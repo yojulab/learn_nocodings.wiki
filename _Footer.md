@@ -1,2 +1,3 @@
+- [‘나는 왜 AI를 써도 좋은 보고서가 안 나올까?’ (김덕중 Firb AI연구소장)](https://youtu.be/Mpk4LNZ_P4c?si=vBHEViASNPucuycD)
 - [자동화 툴, AI로 더 자동화하는 방법 (유호석 라이즈모먼트AI 대표)](https://youtu.be/JIPSIEzck3I?si=TO-M89vEBbjjZZKW)
 - [series - 엑셀만 넣어도 보고서 작성! 입 벌어지게 하는 AI툴들 (김덕중 Firb AI연구소장)](https://youtu.be/6IsYJy3ussQ?si=eA6rSW31lJg5XtNl)
